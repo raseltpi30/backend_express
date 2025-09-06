@@ -10,7 +10,7 @@ app.use(cookieParser());
 
 // Middleware to check if the user is logged in
 const isLoggedIn = (req, res, next) => {
-    const login = true; 
+    const login = true;
     if (login) {
         req.body = {
             id: 101,
